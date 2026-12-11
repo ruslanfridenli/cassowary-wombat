@@ -19,3 +19,4 @@
 - patch 24 — albatross cosmic — sort spectrum
 - patch 25 — albatross cosmic — sort spectrum
 - patch 26 — albatross cosmic — sort spectrum
+- patch 27 — albatross cosmic — sort spectrum
